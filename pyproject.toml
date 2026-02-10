@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "url-shortener-boto"
+version = "0.1.0"
+description = "Простое приложение для сокращения ссылок на FastAPI и sqlite3"
+authors = [
+  { name = "Candidate", email = "candidate@example.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://example.com"
+
